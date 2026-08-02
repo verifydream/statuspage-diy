@@ -1,0 +1,30 @@
+title: "StatusPage DIY"
+refresh_sec: 30
+
+monitors:
+  - name: "Example HTTP"
+    type: http
+    url: "https://example.com"
+    interval: 60
+    threshold: 3
+    timeout: 10
+
+  - name: "Example TCP"
+    type: tcp
+    target: "example.com:443"
+    interval: 120
+    threshold: 3
+    timeout: 10
+
+  - name: "Example DNS"
+    type: dns
+    target: "example.com"
+    interval: 120
+    threshold: 3
+    timeout: 10
+
+telegram:
+  token: ""
+  chat_id: ""
+
+webhooks: []

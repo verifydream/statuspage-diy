@@ -1,0 +1,15 @@
+[Unit]
+Description=StatusPage DIY — self-hosted uptime dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=veri
+WorkingDirectory=/home/veri/statuspage-diy
+ExecStart=/home/veri/statuspage-diy/statuspage-diy -config /home/veri/statuspage-diy/config.yaml -addr :8080
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
